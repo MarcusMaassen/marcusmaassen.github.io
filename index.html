@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#fcfcfa">
+  <title>Marcus Maassen | Economics | Stockholm School of Economics</title>
+  <meta name="description" content="Marcus Maassen, PhD student in Economics at the Stockholm School of Economics, working in industrial organization.">
+  <style>
+    :root {
+      --bg: #fcfcfa;
+      --ink: #161616;
+      --muted: #5f5f5f;
+      --rule: #dcdcd8;
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Helvetica Neue", Helvetica, Arial, system-ui, sans-serif;
+      font-size: 17px;
+      line-height: 1.75;
+    }
+    a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    a:hover { text-decoration-thickness: 2px; }
+
+    .skip { position: absolute; left: -9999px; }
+    .skip:focus { left: 16px; top: 16px; background: #fff; padding: 6px 10px; }
+
+    main { max-width: 970px; margin: 0 auto; padding: 72px 32px 96px; }
+
+    /* ---------- Intro ---------- */
+    .intro { display: flex; justify-content: space-between; gap: 56px; align-items: flex-start; }
+    .intro-text { max-width: 670px; }
+    .eyebrow {
+      margin: 0 0 14px;
+      font-size: 12px; letter-spacing: .14em; text-transform: uppercase;
+    }
+    h1 {
+      margin: 0 0 28px;
+      font-size: 60px; font-weight: 700; line-height: 1.05; letter-spacing: -0.045em;
+    }
+    .bio p { margin: 0 0 24px; }
+    .contact { display: flex; flex-wrap: wrap; gap: 28px; font-size: 14px; }
+    .contact a { display: inline-flex; align-items: center; gap: 6px; }
+    .icon { width: 16px; height: 16px; flex-shrink: 0; }
+    .arrow { text-decoration: none; display: inline-block; margin-left: 2px; }
+
+    .portrait {
+      width: 190px; height: 238px; object-fit: cover; border-radius: 6px;
+      background: #e9e9e5; flex-shrink: 0; margin-top: 46px;
+    }
+
+    /* ---------- Sections ---------- */
+    .section {
+      display: grid; grid-template-columns: 190px 1fr; gap: 0;
+      margin-top: 72px; padding-top: 30px; border-top: 1px solid var(--ink);
+    }
+    .section + .section { margin-top: 56px; }
+    .section-label { margin: 0; font-size: 15px; font-weight: 700; line-height: 1.6; }
+    .section-body p { margin: 0 0 10px; font-size: 15px; }
+
+    /* ---------- Papers (for later) ---------- */
+    .paper { padding-bottom: 32px; margin-bottom: 32px; border-bottom: 1px solid var(--rule); }
+    .paper:last-child { border-bottom: 0; margin-bottom: 0; }
+    .paper h3 { margin: 0 0 6px; font-size: 22px; font-weight: 700; line-height: 1.35; letter-spacing: -0.01em; }
+    .paper .with { margin: 0 0 4px; font-size: 14px; }
+    .paper .status { margin: 0 0 14px; font-size: 13px; color: var(--muted); }
+    .paper .actions { display: flex; flex-wrap: wrap; gap: 24px; font-size: 13px; margin-bottom: 12px; }
+    .paper .actions a { display: inline-flex; align-items: center; gap: 6px; }
+    details { font-size: 13px; }
+    summary { cursor: pointer; list-style: none; display: inline-flex; gap: 10px; }
+    summary::-webkit-details-marker { display: none; }
+    summary::after { content: "+"; font-size: 16px; line-height: 1.2; }
+    details[open] summary::after { content: "\2212"; }
+    details p { margin: 10px 0 0; font-size: 15px; line-height: 1.7; }
+
+    @media (max-width: 760px) {
+      main { padding: 44px 22px 72px; }
+      .intro { flex-direction: column-reverse; gap: 28px; }
+      .portrait { margin-top: 0; width: 150px; height: 188px; }
+      h1 { font-size: 44px; }
+      .section { grid-template-columns: 1fr; gap: 14px; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <main id="main">
+
+    <section class="intro" aria-label="Marcus Maassen">
+      <div class="intro-text">
+        <p class="eyebrow">Industrial organization</p>
+        <h1>Marcus Maassen</h1>
+        <div class="bio">
+          <p>I am a PhD student in Economics at the Stockholm School of Economics. My research is in industrial organization.</p>
+          <div class="contact" aria-label="Contact and curriculum vitae">
+            <a href="cv.pdf" aria-label="Download CV (PDF)">
+              <svg class="icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true">
+                <path d="M3.5 1.5h6l3 3v10h-9z"/><path d="M9.5 1.5v3h3"/>
+                <path d="M5.5 12c1.5-1 3-4 2.5-5.5-.4-1-1.4.2-.6 1.7.8 1.5 2.2 2.6 3.1 2.4.8-.2.2-1-1.6-.8-1.8.2-3.6 1.4-3.4 2.2z"/>
+              </svg>
+              CV
+            </a>
+            <a href="mailto:marcus.hagman@hhs.se">marcus.hagman@hhs.se<span class="arrow" aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </div>
+      <!-- Upload a portrait photo named photo.jpg next to this file -->
+      <img class="portrait" src="photo.jpg" alt="Portrait of Marcus Maassen">
+    </section>
+
+    <section class="section" aria-labelledby="advisors-label">
+      <h2 class="section-label" id="advisors-label">Advisors</h2>
+      <div class="section-body">
+        <p><a href="https://www.richardfriberg.se/">Richard Friberg</a> (primary), <a href="https://sites.google.com/site/tellingsensse/home">Tore Ellingsen</a>, and <a href="https://sites.google.com/view/andreea-enache">Andreea Enache</a></p>
+      </div>
+    </section>
+
+    <!--
+    RESEARCH SECTION: hidden for now. To show it, delete the comment markers
+    (this line and the closing one below). Copy one <article> block per paper.
+
+    <section class="section" aria-labelledby="research-label">
+      <h2 class="section-label" id="research-label">Research</h2>
+      <div class="section-body">
+
+        <article class="paper">
+          <h3>Paper Title</h3>
+          <p class="with">with <a href="https://example.com">Coauthor Name</a></p>
+          <p class="status">Working paper</p>
+          <div class="actions">
+            <a href="papers/paper1.pdf">
+              <svg class="icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true">
+                <path d="M3.5 1.5h6l3 3v10h-9z"/><path d="M9.5 1.5v3h3"/>
+              </svg>
+              Download
+            </a>
+          </div>
+          <details>
+            <summary>Abstract</summary>
+            <p>Abstract text goes here.</p>
+          </details>
+        </article>
+
+      </div>
+    </section>
+    -->
+
+  </main>
+</body>
+</html>
